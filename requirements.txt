@@ -1,0 +1,12 @@
+# =====================================================================
+# Requirements for Algebra Intelligent Tutoring System (ITS)
+# =====================================================================
+
+# The application is designed to be 100% functional out-of-the-box
+# using Python 3.8+ standard libraries (tkinter, xml.etree, json, math).
+
+# Optional / Extended Semantic Web & Reasoner Libraries:
+# Uncomment below if you wish to run additional external ontology manipulation
+# or execute live Pellet / HermiT reasoner directly via Python:
+# owlready2>=0.40
+# rdflib>=6.3.0
